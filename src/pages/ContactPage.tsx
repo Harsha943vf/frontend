@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { Link } from "react-router-dom"
-import { IoArrowBack, IoCodeSlash, IoMail, IoLocation, IoCall, IoGlobe } from "react-icons/io5"
+import { IoArrowBack, IoCodeSlash, IoMail, IoLocation, IoGlobe } from "react-icons/io5"
 import { LuGithub, LuTwitter, LuLinkedin, LuMessageSquare } from "react-icons/lu"
 import { toast } from "react-hot-toast"
 

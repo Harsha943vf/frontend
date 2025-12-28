@@ -29,7 +29,7 @@ export const useSocket = (): SocketContextType => {
 
 const BACKEND_URL =
   import.meta.env.VITE_BACKEND_URL ||
-  "https://backend-xyz.onrender.com"
+  "https://backend-bsw3.onrender.com"
 
 const SocketProvider = ({ children }: { children: ReactNode }) => {
     const {

@@ -1,6 +1,6 @@
 import { useNavigate, Link } from "react-router-dom"
-import { useCallback } from "react"
-import { v4 as uuidv4 } from "uuid"
+//import { useCallback } from "react"
+//import { v4 as uuidv4 } from "uuid"
 
 const Logo = () => (
   <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
